@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enviar Dinero</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body>
+    
+    <div class="container mt-5">
+
+        <h1>Enviar Dinero</h1>
+
+        <form id="sendForm">
+
+            <!-- Contacto -->
+            <div class="mb-3">
+
+                <label>Contacto</label>
+
+                <input type="text" class="form-control" id="contacto" list="contactos" placeholder="Buscar contacto" required>
+
+                <!-- 🔵 AGREGAR AQUÍ -->
+                <datalist id="contactos">
+
+                    <option value="Juan Pérez">
+                    <option value="María González">
+                    <option value="Carlos Soto">
+
+                </datalist>  
+
+            </div>
+
+            <!-- Monto -->
+            <div class="mb-3">
+
+                <label>Monto</label>
+
+                <input type="number" class="form-control" id="envioMonto" required>
+
+            </div>
+
+            <button type="submit" class="btn btn-primary">Enviar</button>
+
+        </form>
+
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
